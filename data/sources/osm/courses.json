@@ -12459,6 +12459,28 @@
   }
  },
  {
+  "osm": "way/1584256412",
+  "name": "Webster State Park Disc Golf Course",
+  "lat": 39.4078357,
+  "lng": -99.449308,
+  "region": "KS",
+  "country": "US",
+  "state": "KS",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Webster State Park Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "relation/17392850",
   "name": null,
   "lat": 37.9553427,
@@ -12894,7 +12916,7 @@
   "wikidata": null,
   "tags": {},
   "mapped": {
-   "tees": 6,
+   "tees": 5,
    "baskets": 5
   }
  },
@@ -12962,6 +12984,28 @@
    "addr:street": "Lewman Way",
    "description": "Jeffersonville Parks & Recreation Disc Golf Course. 18 holes with 2 practice holes. Beautiful scenery, please respect the animals and the course enjoy with family and friends. There are bathrooms at the entrance and trashcans throughout the course.",
    "name": "Chapel Lake Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/14423809394",
+  "name": "Coldstream DGC",
+  "lat": 38.0934537,
+  "lng": -84.4999576,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+  "operator": "Lexington Parks & Recreation",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Coldstream DGC"
   },
   "mapped": {
    "tees": 0,
@@ -13059,6 +13103,50 @@
   }
  },
  {
+  "osm": "node/14423809396",
+  "name": "Georgetown College",
+  "lat": 38.2064873,
+  "lng": -84.5515229,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": "no",
+  "access": "permissive",
+  "wikidata": null,
+  "tags": {
+   "name": "Georgetown College"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/14423809395",
+  "name": "Georgetown Nazerene",
+  "lat": 38.2018279,
+  "lng": -84.5469893,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": "no",
+  "access": "permissive",
+  "wikidata": null,
+  "tags": {
+   "name": "Georgetown Nazerene"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "way/955449021",
   "name": "Greensburg Fitness Park",
   "lat": 37.2460658,
@@ -13074,6 +13162,28 @@
   "wikidata": null,
   "tags": {
    "name": "Greensburg Fitness Park"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/14423809397",
+  "name": "Jacobson Disc Golf Course",
+  "lat": 37.9876449,
+  "lng": -84.4196167,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+  "operator": "Lexington Parks & Recreation",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Jacobson Disc Golf Course"
   },
   "mapped": {
    "tees": 0,
@@ -13180,8 +13290,8 @@
   "country": "US",
   "state": "KY",
   "holes": null,
-  "website": null,
-  "operator": null,
+  "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+  "operator": "Lexington Parks & Recreation",
   "fee": "no",
   "access": "yes",
   "wikidata": null,
@@ -13220,10 +13330,10 @@
   }
  },
  {
-  "osm": "node/11867386138",
-  "name": "Shillito Disc Golf Course",
-  "lat": 37.987569,
-  "lng": -84.5333734,
+  "osm": "node/14423809399",
+  "name": "Scott County Park",
+  "lat": 38.240443,
+  "lng": -84.5721722,
   "region": "KY",
   "country": "US",
   "state": "KY",
@@ -13234,12 +13344,56 @@
   "access": "yes",
   "wikidata": null,
   "tags": {
+   "name": "Scott County Park"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/11867386138",
+  "name": "Shillito Disc Golf Course",
+  "lat": 37.987569,
+  "lng": -84.5333734,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+  "operator": "Lexington Parks & Recreation",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
    "dog": "leashed",
    "name": "Shillito Disc Golf Course"
   },
   "mapped": {
    "tees": 0,
    "baskets": 0
+  }
+ },
+ {
+  "osm": "node/14423809398",
+  "name": "Veterans Disc Golf Course",
+  "lat": 37.9539188,
+  "lng": -84.5039605,
+  "region": "KY",
+  "country": "US",
+  "state": "KY",
+  "holes": null,
+  "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+  "operator": "Lexington Parks & Recreation",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Veterans Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 3,
+   "baskets": 3
   }
  },
  {
@@ -13260,8 +13414,8 @@
    "name": "Veterans Park Disc Golf Course"
   },
   "mapped": {
-   "tees": 3,
-   "baskets": 5
+   "tees": 1,
+   "baskets": 2
   }
  },
  {
@@ -13802,6 +13956,319 @@
   }
  },
  {
+  "osm": "node/1832660803",
+  "name": null,
+  "lat": 38.940532,
+  "lng": -77.186237,
+  "region": "MD",
+  "country": "US",
+  "state": "VA",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/7363773656",
+  "name": null,
+  "lat": 43.9585722,
+  "lng": -70.0437052,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": "Enman Field",
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "addr:city": "Brunswick",
+   "addr:postcode": "04011",
+   "addr:state": "ME",
+   "addr:street": "River Road"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/12494899294",
+  "name": null,
+  "lat": 44.0243409,
+  "lng": -70.368865,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/317417348",
+  "name": null,
+  "lat": 44.9063727,
+  "lng": -68.6661065,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/817994473",
+  "name": null,
+  "lat": 44.1633425,
+  "lng": -70.2359748,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/868503405",
+  "name": null,
+  "lat": 43.701455,
+  "lng": -70.3747227,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": "yes",
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/13429899814",
+  "name": "Enman Riverside Disc Golf",
+  "lat": 46.8067292,
+  "lng": -67.9934534,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Enman Riverside Disc Golf"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/7176521697",
+  "name": "Grant's Nonesuch Valley Farm Disc Golf",
+  "lat": 43.579631,
+  "lng": -70.4757282,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": "https://grantsnonesuchvalleyfarmdiscgolf.com/",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "addr:city": "Saco",
+   "addr:postcode": "04072",
+   "addr:state": "ME",
+   "addr:street": "McKenney Road",
+   "name": "Grant's Nonesuch Valley Farm Disc Golf"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/13525602716",
+  "name": "Maple Ridge Disc Golf",
+  "lat": 46.5737245,
+  "lng": -67.9519378,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": "https://www.mapleridgediscgolf.com/",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Maple Ridge Disc Golf"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/6753463620",
+  "name": "Outdoor Center",
+  "lat": 43.9025563,
+  "lng": -70.2596145,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": "https://pinelandfarms.org/recreation/",
+  "operator": null,
+  "fee": null,
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "addr:city": "New Gloucester",
+   "addr:postcode": "04260",
+   "addr:state": "ME",
+   "addr:street": "Farm View Drive",
+   "name": "Outdoor Center"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/14022691898",
+  "name": "Payson Park Disc Golf Course",
+  "lat": 43.683823,
+  "lng": -70.2708755,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": "https://www.portlandmaine.gov/parks-recreation-facilities-0?contentId=021c99c4-f275-4ab8-9b14-3704e49ee246",
+  "operator": "City of Portland",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Payson Park Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/455381486",
+  "name": "Pleasant Hill Disc Golf",
+  "lat": 43.5903152,
+  "lng": -70.3047732,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": "https://philldiscgolf.com/",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Pleasant Hill Disc Golf"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/410620401",
+  "name": "Quarry Run Disc Golf",
+  "lat": 44.2942759,
+  "lng": -69.767851,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "addr:city": "Augusta",
+   "addr:postcode": "04330",
+   "addr:state": "ME",
+   "addr:street": "Hospital Street",
+   "name": "Quarry Run Disc Golf"
+  },
+  "mapped": {
+   "tees": 6,
+   "baskets": 4
+  }
+ },
+ {
+  "osm": "node/8627462503",
+  "name": "The Beast",
+  "lat": 43.9595685,
+  "lng": -70.0449636,
+  "region": "ME",
+  "country": "US",
+  "state": "ME",
+  "holes": null,
+  "website": null,
+  "operator": "Enman Field",
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "The Beast"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "node/2797217369",
   "name": null,
   "lat": 42.348763,
@@ -14266,8 +14733,8 @@
  {
   "osm": "way/1070810886",
   "name": null,
-  "lat": 42.6796404,
-  "lng": -85.8059515,
+  "lat": 42.6798619,
+  "lng": -85.8058157,
   "region": "MI",
   "country": "US",
   "state": "MI",
@@ -14740,7 +15207,7 @@
    "name": "Grand Woods Park"
   },
   "mapped": {
-   "tees": 10,
+   "tees": 11,
    "baskets": 12
   }
  },
@@ -14991,6 +15458,28 @@
   "mapped": {
    "tees": 17,
    "baskets": 17
+  }
+ },
+ {
+  "osm": "node/11643043466",
+  "name": "MadMando Discs",
+  "lat": 43.0321681,
+  "lng": -89.4978945,
+  "region": "MI",
+  "country": "US",
+  "state": "WI",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "MadMando Discs"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
   }
  },
  {
@@ -15543,88 +16032,6 @@
   "mapped": {
    "tees": 8,
    "baskets": 9
-  }
- },
- {
-  "osm": "node/14060409258",
-  "name": "Whitehall Township Disc Golf Course",
-  "lat": 43.4041896,
-  "lng": -86.295626,
-  "region": "MI",
-  "country": "US",
-  "state": "MI",
-  "holes": null,
-  "website": null,
-  "operator": "Whitehall Disc Golf Club",
-  "fee": "no",
-  "access": "yes",
-  "wikidata": null,
-  "tags": {
-   "name": "Whitehall Township Disc Golf Course"
-  },
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
-  "osm": "node/2469701314",
-  "name": null,
-  "lat": 43.5976501,
-  "lng": -96.5651574,
-  "region": "MN",
-  "country": "US",
-  "state": "SD",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
-  "osm": "way/1557256889",
-  "name": null,
-  "lat": 43.4377293,
-  "lng": -96.6993802,
-  "region": "MN",
-  "country": "US",
-  "state": "SD",
-  "holes": null,
-  "website": "https://www.facebook.com/hburgdiscgolf",
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 9,
-   "baskets": 9
-  }
- },
- {
-  "osm": "node/5538870231",
-  "name": null,
-  "lat": 44.5041423,
-  "lng": -96.4344156,
-  "region": "MN",
-  "country": "US",
-  "state": "MN",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
   }
  },
  {
@@ -16195,26 +16602,6 @@
   }
  },
  {
-  "osm": "way/1436535010",
-  "name": null,
-  "lat": 45.4023464,
-  "lng": -96.6683803,
-  "region": "MN",
-  "country": "US",
-  "state": "SD",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
   "osm": "way/1569001315",
   "name": null,
   "lat": 44.8474486,
@@ -16302,28 +16689,6 @@
   },
   "mapped": {
    "tees": 1,
-   "baskets": 0
-  }
- },
- {
-  "osm": "way/244795382",
-  "name": "Bramble Links Disc Golf Course",
-  "lat": 44.9091612,
-  "lng": -97.1265389,
-  "region": "MN",
-  "country": "US",
-  "state": "SD",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {
-   "name": "Bramble Links Disc Golf Course"
-  },
-  "mapped": {
-   "tees": 0,
    "baskets": 0
   }
  },
@@ -16835,28 +17200,6 @@
    "lit": "no",
    "name": "Riebe Park Disc Golf Course",
    "surface": "grass"
-  },
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
-  "osm": "way/137240469",
-  "name": "SDSU Disc Golf Course",
-  "lat": 44.3178369,
-  "lng": -96.7745065,
-  "region": "MN",
-  "country": "US",
-  "state": "SD",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {
-   "name": "SDSU Disc Golf Course"
   },
   "mapped": {
    "tees": 0,
@@ -21909,6 +22252,28 @@
   }
  },
  {
+  "osm": "node/14410265554",
+  "name": "Kentwood Park Disc Golf Course",
+  "lat": 35.7762243,
+  "lng": -78.6964082,
+  "region": "NC",
+  "country": "US",
+  "state": "NC",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Kentwood Park Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 18,
+   "baskets": 18
+  }
+ },
+ {
   "osm": "node/14143484549",
   "name": "Leland Disc Golf Park",
   "lat": 34.2458976,
@@ -23100,6 +23465,28 @@
   }
  },
  {
+  "osm": "way/470881691",
+  "name": null,
+  "lat": 42.9442482,
+  "lng": -70.8560431,
+  "region": "NH",
+  "country": "US",
+  "state": "NH",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "description": "practice"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "node/4741450116",
   "name": null,
   "lat": 42.610767,
@@ -23134,28 +23521,6 @@
   "access": null,
   "wikidata": null,
   "tags": {},
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
-  "osm": "way/470881691",
-  "name": null,
-  "lat": 42.9442482,
-  "lng": -70.8560431,
-  "region": "NH",
-  "country": "US",
-  "state": "NH",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {
-   "description": "practice"
-  },
   "mapped": {
    "tees": 0,
    "baskets": 0
@@ -28222,6 +28587,26 @@
   }
  },
  {
+  "osm": "node/14060121412",
+  "name": null,
+  "lat": 43.1746298,
+  "lng": -124.1981462,
+  "region": "OR",
+  "country": "US",
+  "state": "OR",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "way/840335448",
   "name": null,
   "lat": 44.0863806,
@@ -28935,6 +29320,28 @@
   "mapped": {
    "tees": 0,
    "baskets": 0
+  }
+ },
+ {
+  "osm": "way/1571196801",
+  "name": "Illinois River Forks Disc Golf Park",
+  "lat": 42.1594415,
+  "lng": -123.6540824,
+  "region": "OR",
+  "country": "US",
+  "state": "OR",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Illinois River Forks Disc Golf Park"
+  },
+  "mapped": {
+   "tees": 21,
+   "baskets": 18
   }
  },
  {
@@ -30798,7 +31205,7 @@
   "holes": null,
   "website": null,
   "operator": null,
-  "fee": "no",
+  "fee": null,
   "access": null,
   "wikidata": null,
   "tags": {},
@@ -31078,7 +31485,7 @@
   "holes": null,
   "website": null,
   "operator": null,
-  "fee": "no",
+  "fee": null,
   "access": null,
   "wikidata": null,
   "tags": {
@@ -31441,6 +31848,287 @@
   "wikidata": null,
   "tags": {
    "name": "hole 2"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/2469701314",
+  "name": null,
+  "lat": 43.5976501,
+  "lng": -96.5651574,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/1557256889",
+  "name": null,
+  "lat": 43.4377293,
+  "lng": -96.6993802,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": "https://www.facebook.com/hburgdiscgolf",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 9,
+   "baskets": 9
+  }
+ },
+ {
+  "osm": "node/5538870231",
+  "name": null,
+  "lat": 44.5041423,
+  "lng": -96.4344156,
+  "region": "SD",
+  "country": "US",
+  "state": "MN",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/1436535010",
+  "name": null,
+  "lat": 45.4023464,
+  "lng": -96.6683803,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/244795382",
+  "name": "Bramble Links Disc Golf Course",
+  "lat": 44.9091612,
+  "lng": -97.1265389,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Bramble Links Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/11993138228",
+  "name": "Custer Disc Golf Course",
+  "lat": 43.7636814,
+  "lng": -103.5927247,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": "Harney Disc Golf Union",
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "dog": "yes",
+   "name": "Custer Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 2,
+   "baskets": 3
+  }
+ },
+ {
+  "osm": "relation/17751844",
+  "name": "Custer Disc Golf Course",
+  "lat": 43.7622349,
+  "lng": -103.5932626,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": "Harney Disc Golf Union",
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "dog": "yes",
+   "name": "Custer Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 16,
+   "baskets": 15
+  }
+ },
+ {
+  "osm": "way/251118492",
+  "name": "Forest Drive Disc Golf Course",
+  "lat": 45.5426569,
+  "lng": -98.6169096,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Forest Drive Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/307747419",
+  "name": "Kiwanis Disc Golf Course",
+  "lat": 43.7331699,
+  "lng": -98.0306655,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Kiwanis Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/2574025912",
+  "name": "Practice Basket",
+  "lat": 45.543062,
+  "lng": -98.6144991,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Practice Basket"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/137240469",
+  "name": "SDSU Disc Golf Course",
+  "lat": 44.3178369,
+  "lng": -96.7745065,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "SDSU Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/206389319",
+  "name": "Spearfish Canyon Disc Golf Course",
+  "lat": 44.4723893,
+  "lng": -103.8523268,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Spearfish Canyon Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/1264566181",
+  "name": "Wareing Motors Disc Golf Course",
+  "lat": 44.3902205,
+  "lng": -103.506214,
+  "region": "SD",
+  "country": "US",
+  "state": "SD",
+  "holes": null,
+  "website": null,
+  "operator": "Wareing Sturgis Ford",
+  "fee": "no",
+  "access": "yes",
+  "wikidata": null,
+  "tags": {
+   "name": "Wareing Motors Disc Golf Course",
+   "opening_hours": "sunrise-sunset"
   },
   "mapped": {
    "tees": 0,
@@ -36587,6 +37275,28 @@
   }
  },
  {
+  "osm": "node/14424204148",
+  "name": "Brushy Creek Disc Golf Course",
+  "lat": 30.5061202,
+  "lng": -97.7834992,
+  "region": "TX",
+  "country": "US",
+  "state": "TX",
+  "holes": null,
+  "website": "https://udisc.com/courses/brushy-creek-dgc-kq8p",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Brushy Creek Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
   "osm": "way/688469052",
   "name": "Castle Hills Disc Golf Course",
   "lat": 33.0320973,
@@ -40314,6 +41024,28 @@
   }
  },
  {
+  "osm": "node/14425129780",
+  "name": "Noble Disc Golf Course",
+  "lat": 35.1303443,
+  "lng": -97.384513,
+  "region": "TX",
+  "country": "US",
+  "state": "OK",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "name": "Noble Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 17,
+   "baskets": 18
+  }
+ },
+ {
   "osm": "node/14372469182",
   "name": "North Central Park Disk Golf Course",
   "lat": 27.5997735,
@@ -41474,8 +42206,8 @@
  {
   "osm": "way/885722965",
   "name": "Texas Golf Center Disc Golf Course",
-  "lat": 32.7627068,
-  "lng": -97.1532002,
+  "lat": 32.7626524,
+  "lng": -97.153059,
   "region": "TX",
   "country": "US",
   "state": "TX",
@@ -45285,6 +46017,26 @@
   }
  },
  {
+  "osm": "node/14062979453",
+  "name": null,
+  "lat": 45.7046606,
+  "lng": -122.5011821,
+  "region": "WA",
+  "country": "US",
+  "state": "WA",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
+  "mapped": {
+   "tees": 5,
+   "baskets": 4
+  }
+ },
+ {
   "osm": "way/734323667",
   "name": null,
   "lat": 45.5348997,
@@ -45804,26 +46556,6 @@
   "mapped": {
    "tees": 0,
    "baskets": 0
-  }
- },
- {
-  "osm": "node/14062979453",
-  "name": null,
-  "lat": 45.7046606,
-  "lng": -122.5011821,
-  "region": "WA",
-  "country": "US",
-  "state": "WA",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 5,
-   "baskets": 4
   }
  },
  {
@@ -47960,28 +48692,6 @@
   }
  },
  {
-  "osm": "way/477858077",
-  "name": null,
-  "lat": 44.0629718,
-  "lng": -87.658197,
-  "region": "WI",
-  "country": "US",
-  "state": "WI",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
-  "wikidata": null,
-  "tags": {
-   "surface": "grass"
-  },
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
   "osm": "way/1435235667",
   "name": null,
   "lat": 42.8449755,
@@ -47994,26 +48704,6 @@
   "operator": null,
   "fee": null,
   "access": "yes",
-  "wikidata": null,
-  "tags": {},
-  "mapped": {
-   "tees": 0,
-   "baskets": 0
-  }
- },
- {
-  "osm": "way/1580307098",
-  "name": null,
-  "lat": 43.053069,
-  "lng": -89.0712572,
-  "region": "WI",
-  "country": "US",
-  "state": "WI",
-  "holes": null,
-  "website": null,
-  "operator": null,
-  "fee": null,
-  "access": null,
   "wikidata": null,
   "tags": {},
   "mapped": {
@@ -48498,6 +49188,48 @@
   "tags": {
    "description": "This is a 27 hole course with a beautiful river side view, the front 18 holes are a bit harder because of the dense woods and the back 9 are fairly easy because of the wide open patches of land."
   },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/477858077",
+  "name": null,
+  "lat": 44.0629718,
+  "lng": -87.658197,
+  "region": "WI",
+  "country": "US",
+  "state": "WI",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "surface": "grass"
+  },
+  "mapped": {
+   "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "way/1580307098",
+  "name": null,
+  "lat": 43.053069,
+  "lng": -89.0712572,
+  "region": "WI",
+  "country": "US",
+  "state": "WI",
+  "holes": null,
+  "website": null,
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {},
   "mapped": {
    "tees": 0,
    "baskets": 0
@@ -49628,6 +50360,32 @@
   },
   "mapped": {
    "tees": 0,
+   "baskets": 0
+  }
+ },
+ {
+  "osm": "node/3740889717",
+  "name": "West Side Park Disc Golf Course",
+  "lat": 43.9848021,
+  "lng": -92.2381019,
+  "region": "WI",
+  "country": "US",
+  "state": "MN",
+  "holes": null,
+  "website": "https://www.dgcoursereview.com/course.php?id=1995&mode=ci",
+  "operator": null,
+  "fee": null,
+  "access": null,
+  "wikidata": null,
+  "tags": {
+   "addr:city": "Eyota",
+   "addr:postcode": "55934",
+   "addr:state": "MN",
+   "addr:street": "5th Street SW",
+   "name": "West Side Park Disc Golf Course"
+  },
+  "mapped": {
+   "tees": 17,
    "baskets": 0
   }
  },

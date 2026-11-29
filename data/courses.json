@@ -657,7 +657,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 10,
+    "tees": 11,
     "baskets": 12
    },
    "geo_osm": {
@@ -44310,7 +44310,9 @@
    "osm_mapped": {
     "tees": 0,
     "baskets": 0
-   }
+   },
+   "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+   "operator": "Lexington Parks & Recreation"
   },
   {
    "id": "osm-node-11867386138",
@@ -44330,7 +44332,9 @@
    "osm_mapped": {
     "tees": 0,
     "baskets": 0
-   }
+   },
+   "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+   "operator": "Lexington Parks & Recreation"
   },
   {
    "id": "osm-relation-18243612",
@@ -44348,13 +44352,15 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "website": "https://www.lexingtonky.gov/sites/default/files/2016-08/Veterans%20Park%20Disk%20Golf.pdf",
    "osm_mapped": {
-    "tees": 3,
-    "baskets": 5
+    "tees": 1,
+    "baskets": 2
    },
    "geo_osm": {
     "holes_assigned": 0,
     "baskets": 18
-   }
+   },
+   "operator": "Lexington Parks & Recreation",
+   "fee": "no"
   },
   {
    "id": "osm-node-11867399317",
@@ -45000,6 +45006,239 @@
    "fee": "no",
    "osm_mapped": {
     "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-way-1584256412",
+   "name": "Webster State Park Disc Golf Course",
+   "lat": 39.4078357,
+   "lng": -99.449308,
+   "state": "KS",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "way/1584256412",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14423809394",
+   "name": "Coldstream DGC",
+   "lat": 38.0934537,
+   "lng": -84.4999576,
+   "state": "KY",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14423809394",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+   "operator": "Lexington Parks & Recreation",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14423809396",
+   "name": "Georgetown College",
+   "lat": 38.2064873,
+   "lng": -84.5515229,
+   "state": "KY",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14423809396",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14423809395",
+   "name": "Georgetown Nazerene",
+   "lat": 38.2018279,
+   "lng": -84.5469893,
+   "state": "KY",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14423809395",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14423809397",
+   "name": "Jacobson Disc Golf Course",
+   "lat": 37.9876449,
+   "lng": -84.4196167,
+   "state": "KY",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14423809397",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://www.lexingtonky.gov/playing/athletics-sports/disc-golf",
+   "operator": "Lexington Parks & Recreation",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14423809399",
+   "name": "Scott County Park",
+   "lat": 38.240443,
+   "lng": -84.5721722,
+   "state": "KY",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14423809399",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-11643043466",
+   "name": "MadMando Discs",
+   "lat": 43.0321681,
+   "lng": -89.4978945,
+   "state": "WI",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/11643043466",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 36
+   }
+  },
+  {
+   "id": "osm-node-14410265554",
+   "name": "Kentwood Park Disc Golf Course",
+   "lat": 35.7762243,
+   "lng": -78.6964082,
+   "state": "NC",
+   "country": "US",
+   "holes": 18,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14410265554",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 18,
+    "baskets": 18
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 18
+   }
+  },
+  {
+   "id": "osm-node-14424204148",
+   "name": "Brushy Creek Disc Golf Course",
+   "lat": 30.5061202,
+   "lng": -97.7834992,
+   "state": "TX",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14424204148",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://udisc.com/courses/brushy-creek-dgc-kq8p",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14425129780",
+   "name": "Noble Disc Golf Course",
+   "lat": 35.1303443,
+   "lng": -97.384513,
+   "state": "OK",
+   "country": "US",
+   "holes": 18,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/14425129780",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 17,
+    "baskets": 18
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 18
+   }
+  },
+  {
+   "id": "osm-node-3740889717",
+   "name": "West Side Park Disc Golf Course",
+   "lat": 43.9848021,
+   "lng": -92.2381019,
+   "state": "MN",
+   "country": "US",
+   "holes": null,
+   "city": "Eyota",
+   "needs_review": true,
+   "added": "2026-11-29",
+   "osm": "node/3740889717",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://www.dgcoursereview.com/course.php?id=1995&mode=ci",
+   "osm_mapped": {
+    "tees": 17,
     "baskets": 0
    }
   }
