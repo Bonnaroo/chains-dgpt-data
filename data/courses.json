@@ -657,7 +657,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 11,
+    "tees": 10,
     "baskets": 12
    },
    "geo_osm": {
@@ -37106,8 +37106,8 @@
    "operator": "City",
    "fee": "no",
    "osm_mapped": {
-    "tees": 0,
-    "baskets": 0
+    "tees": 2,
+    "baskets": 4
    }
   },
   {
@@ -37190,7 +37190,8 @@
    "geo_osm": {
     "holes_assigned": 0,
     "baskets": 18
-   }
+   },
+   "fee": "no"
   },
   {
    "id": "osm-node-5768946050",
@@ -39802,7 +39803,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
     "tees": 15,
-    "baskets": 17
+    "baskets": 18
    },
    "geo_osm": {
     "holes_assigned": 0,
@@ -39912,17 +39913,17 @@
    "city": null,
    "needs_review": true,
    "added": "2026-10-25",
-   "osm": "node/14174634919",
+   "osm": "relation/13479435",
    "source_osm": true,
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 21,
-    "baskets": 20
+    "tees": 23,
+    "baskets": 21
    },
    "geo_osm": {
     "holes_assigned": 0,
-    "baskets": 20
+    "baskets": 21
    }
   },
   {
@@ -40004,7 +40005,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 15,
+    "tees": 0,
     "baskets": 0
    }
   },
@@ -40024,7 +40025,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
     "tees": 3,
-    "baskets": 8
+    "baskets": 7
    },
    "geo_osm": {
     "holes_assigned": 0,
@@ -45239,6 +45240,133 @@
    "website": "https://www.dgcoursereview.com/course.php?id=1995&mode=ci",
    "osm_mapped": {
     "tees": 17,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14443199788",
+   "name": "East La Loma Disc Golf Course",
+   "lat": 37.6513843,
+   "lng": -120.9608491,
+   "state": "CA",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "node/14443199788",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "operator": "Modesto Area Disc Golfers",
+   "fee": "yes",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14443199792",
+   "name": "Indigeny",
+   "lat": 38.0059075,
+   "lng": -120.3216234,
+   "state": "CA",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "node/14443199792",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://udisc.com/courses/indigeny-Fl9r",
+   "operator": "Indigeny",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-5570782677",
+   "name": "Micke Grove Disc Golf Course",
+   "lat": 38.0833959,
+   "lng": -121.274263,
+   "state": "CA",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "node/5570782677",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14443199787",
+   "name": "Only The Best Discs",
+   "lat": 37.9808537,
+   "lng": -121.2968847,
+   "state": "CA",
+   "country": "US",
+   "holes": null,
+   "city": "Stockton",
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "node/14443199787",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://otbdiscs.com/",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-14432569912",
+   "name": "Top Teir Disc Golf",
+   "lat": 45.7836118,
+   "lng": -108.5147034,
+   "state": "MT",
+   "country": "US",
+   "holes": null,
+   "city": "Billings",
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "node/14432569912",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://www.toptierdiscgolf.com",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 9
+   }
+  },
+  {
+   "id": "osm-way-1589952541",
+   "name": "Mossy Roc",
+   "lat": 48.7268737,
+   "lng": -122.3736419,
+   "state": "WA",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-06",
+   "osm": "way/1589952541",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://www.whatcomdiscgolfclub.com/mossy-roc",
+   "operator": "Whatcom Disc Golf Club",
+   "osm_mapped": {
+    "tees": 0,
     "baskets": 0
    }
   }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T16:36:28.786277Z",
+ "fetched": "2026-12-06T16:41:11.485448Z",
  "regions": {
   "AL": {
    "courses": 34,
@@ -18,7 +18,7 @@
    "nodes": 130
   },
   "CA": {
-   "courses": 117,
+   "courses": 122,
    "nodes": 534
   },
   "CO": {
@@ -33,13 +33,10 @@
    "courses": 6,
    "nodes": 3
   },
-  "FL": {
-   "courses": 29,
-   "nodes": 221
-  },
+  "FL": "FAILED",
   "GA": {
    "courses": 73,
-   "nodes": 454
+   "nodes": 460
   },
   "HI": {
    "courses": 2,
@@ -79,15 +76,15 @@
   },
   "MD": {
    "courses": 55,
-   "nodes": 273
+   "nodes": 308
   },
   "MA": {
    "courses": 54,
    "nodes": 102
   },
   "MI": {
-   "courses": 150,
-   "nodes": 1098
+   "courses": 154,
+   "nodes": 1161
   },
   "MN": {
    "courses": 137,
@@ -102,7 +99,7 @@
    "nodes": 638
   },
   "MT": {
-   "courses": 37,
+   "courses": 38,
    "nodes": 149
   },
   "NE": {
@@ -131,14 +128,14 @@
   },
   "NC": {
    "courses": 98,
-   "nodes": 639
+   "nodes": 645
   },
   "ND": {
    "courses": 27,
    "nodes": 102
   },
   "OH": {
-   "courses": 134,
+   "courses": 137,
    "nodes": 732
   },
   "OK": {
@@ -159,7 +156,7 @@
   },
   "SC": {
    "courses": 51,
-   "nodes": 310
+   "nodes": 334
   },
   "SD": {
    "courses": 13,
@@ -174,8 +171,8 @@
    "nodes": 858
   },
   "UT": {
-   "courses": 63,
-   "nodes": 336
+   "courses": 62,
+   "nodes": 319
   },
   "VT": {
    "courses": 26,
@@ -186,13 +183,10 @@
    "nodes": 710
   },
   "WA": {
-   "courses": 128,
+   "courses": 129,
    "nodes": 506
   },
-  "WV": {
-   "courses": 61,
-   "nodes": 212
-  },
+  "WV": "FAILED",
   "WI": {
    "courses": 95,
    "nodes": 461
@@ -207,9 +201,9 @@
   }
  },
  "totals": {
-  "courses": 2392,
-  "named": 1504,
-  "nodes": 10188,
-  "courses_with_geometry": 199
+  "courses": 2376,
+  "named": 1492,
+  "nodes": 10021,
+  "courses_with_geometry": 192
  }
 }
