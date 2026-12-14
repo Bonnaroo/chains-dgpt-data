@@ -37108,6 +37108,10 @@
    "osm_mapped": {
     "tees": 2,
     "baskets": 4
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 11
    }
   },
   {
@@ -39803,7 +39807,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
     "tees": 15,
-    "baskets": 18
+    "baskets": 17
    },
    "geo_osm": {
     "holes_assigned": 0,
@@ -39913,17 +39917,17 @@
    "city": null,
    "needs_review": true,
    "added": "2026-10-25",
-   "osm": "relation/13479435",
+   "osm": "node/14174634919",
    "source_osm": true,
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 23,
-    "baskets": 21
+    "tees": 21,
+    "baskets": 20
    },
    "geo_osm": {
     "holes_assigned": 0,
-    "baskets": 21
+    "baskets": 20
    }
   },
   {
@@ -40005,7 +40009,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 0,
+    "tees": 15,
     "baskets": 0
    }
   },
@@ -40025,7 +40029,7 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
     "tees": 3,
-    "baskets": 7
+    "baskets": 8
    },
    "geo_osm": {
     "holes_assigned": 0,
@@ -45365,6 +45369,49 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "website": "https://www.whatcomdiscgolfclub.com/mossy-roc",
    "operator": "Whatcom Disc Golf Club",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-870404909",
+   "name": "Disc golf course (unnamed on OpenStreetMap)",
+   "lat": 28.1625204,
+   "lng": -80.6626522,
+   "state": "FL",
+   "country": "US",
+   "holes": 18,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-14",
+   "osm": "node/870404909",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 18,
+    "baskets": 18
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 18
+   }
+  },
+  {
+   "id": "osm-way-1593028054",
+   "name": "Waveny Disc Golf",
+   "lat": 41.121215,
+   "lng": -73.4959949,
+   "state": "CT",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-14",
+   "osm": "way/1593028054",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
     "tees": 0,
     "baskets": 0
