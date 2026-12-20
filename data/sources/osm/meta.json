@@ -1,11 +1,14 @@
 {
- "fetched": "2026-12-13T23:19:02.676997Z",
+ "fetched": "2026-12-20T13:54:41.245267Z",
  "regions": {
   "AL": {
-   "courses": 34,
+   "courses": 35,
    "nodes": 306
   },
-  "AK": "FAILED",
+  "AK": {
+   "courses": 53,
+   "nodes": 169
+  },
   "AZ": {
    "courses": 26,
    "nodes": 286
@@ -19,17 +22,14 @@
    "courses": 121,
    "nodes": 432
   },
-  "CT": {
-   "courses": 13,
-   "nodes": 3
-  },
+  "CT": "FAILED",
   "DE": {
    "courses": 6,
    "nodes": 3
   },
   "FL": {
    "courses": 29,
-   "nodes": 257
+   "nodes": 328
   },
   "GA": {
    "courses": 74,
@@ -56,8 +56,8 @@
    "nodes": 232
   },
   "KS": {
-   "courses": 139,
-   "nodes": 202
+   "courses": 140,
+   "nodes": 204
   },
   "KY": {
    "courses": 65,
@@ -92,17 +92,11 @@
    "nodes": 38
   },
   "MO": {
-   "courses": 149,
-   "nodes": 639
+   "courses": 150,
+   "nodes": 641
   },
-  "MT": {
-   "courses": 38,
-   "nodes": 149
-  },
-  "NE": {
-   "courses": 20,
-   "nodes": 95
-  },
+  "MT": "FAILED",
+  "NE": "FAILED",
   "NV": {
    "courses": 12,
    "nodes": 153
@@ -127,16 +121,13 @@
    "courses": 99,
    "nodes": 668
   },
-  "ND": {
-   "courses": 27,
-   "nodes": 102
-  },
+  "ND": "FAILED",
   "OH": {
    "courses": 137,
    "nodes": 732
   },
   "OK": {
-   "courses": 45,
+   "courses": 46,
    "nodes": 178
   },
   "OR": {
@@ -151,10 +142,7 @@
    "courses": 4,
    "nodes": 0
   },
-  "SC": {
-   "courses": 51,
-   "nodes": 353
-  },
+  "SC": "FAILED",
   "SD": {
    "courses": 13,
    "nodes": 56
@@ -164,7 +152,7 @@
    "nodes": 236
   },
   "TX": {
-   "courses": 434,
+   "courses": 435,
    "nodes": 858
   },
   "UT": {
@@ -175,10 +163,7 @@
    "courses": 26,
    "nodes": 54
   },
-  "VA": {
-   "courses": 99,
-   "nodes": 710
-  },
+  "VA": "FAILED",
   "WA": {
    "courses": 129,
    "nodes": 506
@@ -201,9 +186,9 @@
   }
  },
  "totals": {
-  "courses": 2344,
-  "named": 1495,
-  "nodes": 10076,
-  "courses_with_geometry": 196
+  "courses": 2348,
+  "named": 1474,
+  "nodes": 9850,
+  "courses_with_geometry": 187
  }
 }

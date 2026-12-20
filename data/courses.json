@@ -45390,12 +45390,12 @@
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "fee": "no",
    "osm_mapped": {
-    "tees": 18,
-    "baskets": 18
+    "tees": 54,
+    "baskets": 53
    },
    "geo_osm": {
     "holes_assigned": 0,
-    "baskets": 18
+    "baskets": 53
    }
   },
   {
@@ -45410,6 +45410,69 @@
    "needs_review": true,
    "added": "2026-12-14",
    "osm": "way/1593028054",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-way-1595672057",
+   "name": "Chapman Pines Disc Golf Course",
+   "lat": 34.7752492,
+   "lng": -86.5483235,
+   "state": "AL",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-20",
+   "osm": "way/1595672057",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "operator": "Volunteers of THE LAND TRUST OF NORTH ALABAMA",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   }
+  },
+  {
+   "id": "osm-node-13677417990",
+   "name": "Long Cedar Disc Golf",
+   "lat": 38.3059683,
+   "lng": -95.2423892,
+   "state": "KS",
+   "country": "US",
+   "holes": 13,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-20",
+   "osm": "node/13677417990",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "osm_mapped": {
+    "tees": 12,
+    "baskets": 13
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 13
+   }
+  },
+  {
+   "id": "osm-node-14491756624",
+   "name": "The Grove Disc Golf Course",
+   "lat": 35.2409965,
+   "lng": -101.8341825,
+   "state": "TX",
+   "country": "US",
+   "holes": null,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-20",
+   "osm": "node/14491756624",
    "source_osm": true,
    "attribution": "© OpenStreetMap contributors (ODbL)",
    "osm_mapped": {
