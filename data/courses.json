@@ -45479,6 +45479,54 @@
     "tees": 0,
     "baskets": 0
    }
+  },
+  {
+   "id": "osm-way-1596225469",
+   "name": "Virginia Lee Crosby Memorial Disc Golf Course",
+   "lat": 39.729005,
+   "lng": -105.2038998,
+   "state": "CO",
+   "country": "US",
+   "holes": 9,
+   "city": null,
+   "needs_review": true,
+   "added": "2026-12-27",
+   "osm": "way/1596225469",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "fee": "no",
+   "osm_mapped": {
+    "tees": 9,
+    "baskets": 9
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 9
+   }
+  },
+  {
+   "id": "osm-node-14521729214",
+   "name": "Sky High Discs",
+   "lat": 43.0326545,
+   "lng": -108.3798662,
+   "state": "WY",
+   "country": "US",
+   "holes": null,
+   "city": "Riverton",
+   "needs_review": true,
+   "added": "2026-12-27",
+   "osm": "node/14521729214",
+   "source_osm": true,
+   "attribution": "© OpenStreetMap contributors (ODbL)",
+   "website": "https://skyhighdiscs.com/",
+   "osm_mapped": {
+    "tees": 0,
+    "baskets": 0
+   },
+   "geo_osm": {
+    "holes_assigned": 0,
+    "baskets": 9
+   }
   }
  ]
 }
